@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7C8C6E"/>
+      <stop offset="100%" style="stop-color:#4A5D3E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="50" cy="50" r="45" fill="#F5F2EA"/>
+  <path d="M50 20 C30 35, 25 55, 50 80 C75 55, 70 35, 50 20" fill="url(#leafGrad)"/>
+  <path d="M50 30 L50 70" stroke="#F5F2EA" stroke-width="2" fill="none"/>
+  <path d="M50 40 Q40 45, 35 55" stroke="#F5F2EA" stroke-width="1.5" fill="none"/>
+  <path d="M50 50 Q60 55, 65 65" stroke="#F5F2EA" stroke-width="1.5" fill="none"/>
+</svg>
